@@ -1,0 +1,41 @@
+{
+  "name": "YEEHAW List",
+  "timestamp": "2025-08-26T19:58:48Z",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 1
+  },
+  "logoURI": "https://imgur.com/a/aWEQfT1",
+  "keywords": [
+    "yeehaw",
+    "base"
+  ],
+  "tags": {
+    "defi": {
+      "name": "DeFi",
+      "description": "Decentralized finance"
+    },
+  },
+  "tokens": [
+    {
+      "chainId": 8453,
+      "address": "0x844B40DB49e480400BA8635DFC6484B7ba32Bad0",
+      "name": "YEEHAW",
+      "symbol": "YEEHAW",
+      "decimals": 18,
+      "logoURI": "https://imgur.com/a/aWEQfT1",
+      "tags": [
+        "defi",
+        "meme"
+      ],
+      "extensions": {
+        "website": "https://sites.google.com/view/yeehaw-howdy-protocol/home",
+        "documentation": "https://sites.google.com/view/yeehaw-howdy-protocol/white-paper",
+        "twitter": "https://x.com/CryptoExists",
+        "discord": "https://t.co/XZjONcsYS5",
+        "email": "yeehawhowdydev@gmail.com"
+      }
+    }
+  ]
+}
